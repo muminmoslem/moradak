@@ -397,7 +397,7 @@ begin
   if st.id is null then return json_build_object('ok',false,'error','token'); end if;
   -- allowlist: only the platform manager 'moamen' with this exact email; everyone else is refused until approved
   if not (st.username = 'moamen' and st.role = 'super') then return json_build_object('ok',false,'error','not_allowed'); end if;
-  if mail is distinct from 'moamenmesalm@gmail.com' then return json_build_object('ok',false,'error','email_not_allowed'); end if;
+  if mail is distinct from '<platform-owner-email>' then return json_build_object('ok',false,'error','email_not_allowed'); end if;
   select * into m from public.memberships where staff_id = st.id and status = 'active' limit 1;
   if m.id is null then return json_build_object('ok',false,'error','no_membership'); end if;
   if m.auth_user_id is not null then
