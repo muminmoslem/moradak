@@ -1,0 +1,25 @@
+# ---- build artifacts / binaries ----
+/download/*.apk
+*.zip
+*.apk
+
+# ---- secrets & env (never commit) ----
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+
+# ---- editor / OS ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- node ----
+node_modules/
+npm-debug.log*
+
+# ---- logs ----
+*.log

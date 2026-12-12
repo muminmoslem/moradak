@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.moradak.app",
+      "sha256_cert_fingerprints": ["33:49:B7:DC:46:CB:1B:4D:8D:77:D3:D7:71:22:32:0D:69:CC:34:DC:AD:04:00:33:0C:8E:1B:3D:B5:7E:11:6B"]
+    }
+  }
+]
